@@ -1,0 +1,6 @@
+Select  
+ENROLLMENT_ID,
+Min(CONVERT(Date,TRANSACTION_DATE)) as FirstReward
+from peus2dedicatesqldb.bnbi_member.FACT_REWARDS_JOURNAL as RJ
+WHERE TRANSACTION_TYPE = 'RI'
+GROUP BY ENROLLMENT_ID
